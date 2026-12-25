@@ -1,6 +1,18 @@
+## 参考的项目
+
+- [s60sc/ESP32_AdBlocker](https://github.com/s60sc/ESP32_AdBlocker)：ESP32 DNS 广告拦截固件上游；本手册固定其 v5.1，并附本地补丁。
+- [privacy-protection-tools/anti-AD](https://github.com/privacy-protection-tools/anti-AD)：anti-AD 规则项目；主表使用其官方域名源 https://anti-ad.net/domains.txt 。
+- [hagezi/dns-blocklists](https://github.com/hagezi/dns-blocklists)：HaGeZi DNS Blocklists；使用 Light 规则及其官方镜像。
+- [217heidai/adblockfilters](https://github.com/217heidai/adblockfilters)：217heidai 广告过滤规则；使用其 dist 分支的 Lite 版本（经官方加速通道）。
+- [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) 与 [arduino/arduino-cli](https://github.com/arduino/arduino-cli)：编译、烧录所用官方 Core 4.0.0 与命令行工具。
+
+以上为参考与规则来源，不代表其官方对本部署的推荐或担保；各项目版本、规则和许可以其官方仓库为准。
+
+---
+
 # ESP32-S3 家庭 DNS 广告拦截：Agent 可执行部署与运维手册
 
-> **版本**：v1.0（脱敏公开版） · **依据时点**：2026-12-25（Asia/Hong_Kong）
+> **版本**：v1.1（脱敏公开版） · **依据时点**：2026-12-25（Asia/Hong_Kong）
 > **参考实例**：鹿小班 ESP32-S3-N16R8 + 上游 s60sc/ESP32_AdBlocker v5.1 + 中国联通 ZXHN F7615UV3b-E-C 光猫 + Windows。
 > 本文只保留通用方法、公开版本号与哈希；真实 SSID、MAC、私网地址、设备序列号、账号口令、密钥、机器路径、用户日志和截图源文件均未收录。公开仓库里只有这份说明，不包含凭据或固件二进制。
 
